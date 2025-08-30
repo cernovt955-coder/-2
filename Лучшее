@@ -1,0 +1,36 @@
+def square(a):
+    S = a * a
+    return a * a
+n = square(25)
+print(n)
+def is_year_leap(a):
+    if a%4 == 0:
+        print(True)
+    else:
+        print(False)
+        return a%4
+print(is_year_leap(2020))
+
+
+def month_to_season(a):
+    b = a
+    if a == 12 and a==1 and a==2:
+        print("Зима")
+    elif a == 3 and a==4 and a==5:
+        print("Весна")
+    elif a == 6 and a==7 and a==8:
+        print("Лето")
+    elif a == 9 and a==10 and a==11:
+        print("Осень")
+        return b
+print(month_to_season(5))
+
+
+[ 18, 14, 10, 6, 2 ]
+range()
+
+month_to_season()
+, 2
+
+lst = [   21,  9, ]
+.
